@@ -36,7 +36,8 @@ createDatabaseConnection(environment.database.url!).then(mongo => {
     updateTranslationMetrics(0, 0);
     
     bot.login(environment.discord.token!).then(() => {
-       sendMessage(`[${process.env.LOGGING_MES}] Q Bot ready`);
+       // disable message because I'm tired of receiving this
+       // sendMessage(`[${process.env.LOGGING_MES}] Q Bot ready`);
     });
 
     container.set(TYPES.Bot, bot);
