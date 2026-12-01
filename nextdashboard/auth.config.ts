@@ -36,6 +36,7 @@ export const authConfig = {
     Discord({
       clientId: environment.api.oauth.clientId,
       clientSecret: environment.api.oauth.secretId,
+      issuer: 'https://discord.com', // Discord now sends iss=https://discord.com (RFC 9207)
       authorization: 'https://discord.com/api/oauth2/authorize?scope=identify+guilds' // shitty design!
       //authorization: { params: { scope: SCOPES.join(' ') } }, // not supported yet.
     })
