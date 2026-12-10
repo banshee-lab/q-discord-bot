@@ -486,7 +486,7 @@
 		"paths": ["Avansa","Ruhe","Aonad"]		
 	},
 	{
-		"zone": "Quoda",
+		"zone": "Qoda",
 		"type": 4,
 		"weekday": 1,
 		"time": "0100",
