@@ -484,5 +484,14 @@
 		"particle": "Quantum",
 		"rss": ["iso2", "parsteel"],
 		"paths": ["Avansa","Ruhe","Aonad"]		
-	}	
+	},
+	{
+		"zone": "Quoda",
+		"type": 4,
+		"weekday": 1,
+		"time": "0100",
+		"particle": "Prism",
+		"rss": ["ore", "gas", "crystal"],
+		"paths": ["Framtid","Nujord","Duportas"]		
+	}
 ]
