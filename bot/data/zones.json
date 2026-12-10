@@ -200,8 +200,8 @@
 	{
 		"zone": "Abilakk",
 		"type": 2,
-		"weekday": 3,
-		"time": "0200",
+		"weekday": 2,
+		"time": "1800",
 		"particle": "Phantom",
 		"rss": ["crystal3", "iso3"],
 		"paths": ["Tholus","Lenara","Anzat"]		
@@ -209,7 +209,7 @@
 	{
 		"zone": "Thosz",
 		"type": 1,
-		"weekday": 5,
+		"weekday": 4,
 		"time": "0000",
 		"particle": "Phantom",
 		"rss": ["iso2", "parsteel"],
@@ -219,7 +219,7 @@
 		"zone": "Eldur",
 		"type": 2,
 		"weekday": 3,
-		"time": "0000",
+		"time": "0100",
 		"particle": "Quantum",
 		"rss": ["iso3", "gas3"],
 		"paths": ["Thosz","Klefaski","Hrojost","Nyrheimur"]						
@@ -228,7 +228,7 @@
 		"zone": "Aylus",
 		"type": 1,
 		"weekday": 5,
-		"time": "0100",
+		"time": "1900",
 		"particle": "Phantom",
 		"rss": ["iso1", "iso2"],
 		"paths": ["Thosz","Duportas","Tazolka"]								
@@ -245,8 +245,8 @@
 	{
 		"zone": "Brellan",
 		"type": 3,
-		"weekday": 1,
-		"time": "0100",
+		"weekday": 7,
+		"time": "1900",
 		"particle": "Phantom",
 		"rss": ["crystal3", "crystal4"],
 		"paths": ["Duportas","Bimasa","Ber'tho"]		
@@ -362,8 +362,8 @@
 	{
 		"zone": "Saldeti",
 		"type": 1,
-		"weekday": 5,
-		"time": "1900",
+		"weekday": 4,
+		"time": "0100",
 		"particle": "Phantom",
 		"rss": ["iso2", "parsteel"],
 		"paths": ["Gelida","Zamaro","Brijac"]		
@@ -486,10 +486,10 @@
 		"paths": ["Avansa","Ruhe","Aonad"]		
 	},
 	{
-		"zone": "Quoda",
+		"zone": "Qoda",
 		"type": 4,
-		"weekday": 2,
-		"time": "0200",
+		"weekday": 1,
+		"time": "0100",
 		"particle": "Prism",
 		"rss": ["ore", "gas", "crystal"],
 		"paths": ["Framtid","Nujord","Duportas"]		
